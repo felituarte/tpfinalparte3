@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyecto interactivo inspirado en Donkey Kong: aventura gráfica y videojuego.">
+  <title>Donkey Kong | Proyecto interactivo</title>
+
+  <!-- Chota CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/chota">
+
+  <!-- Tipografias -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Press+Start+2P&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="inicio">
+
+  <header class="hero">
+    <div class="container">
+
+      <nav class="nav">
+        <div class="nav-left">
+          <a class="brand" href="#inicio">DK<span>!</span></a>
+        </div>
+
+        <div class="nav-right">
+          <div class="tabs">
+            <a href="#proyecto">Proyecto</a>
+            <a href="#aventura">Aventura</a>
+            <a href="#videojuego">Videojuego</a>
+            <a href="#equipo">Equipo</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">TRABAJO FINAL · PROGRAMACIÓN WEB</p>
+
+        <h1>DONKEY<br><span>KONG</span></h1>
+
+        <p class="hero-subtitle">
+          Una aventura entre bananas, barriles y decisiones.
+        </p>
+
+        <p class="hero-copy">
+          Dos experiencias interactivas inspiradas en el universo de Donkey Kong.
+          Explorá el proyecto y jugá directamente desde esta página.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary big-button" href="#aventura">
+            EXPLORAR AVENTURA
+          </a>
+
+          <a class="button outline big-button" href="#videojuego">
+            IR AL VIDEOJUEGO
+          </a>
+        </div>
+
+        <div class="pixel-divider" aria-hidden="true">
+          ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <strong>01</strong>
+          <span>AVENTURA GRÁFICA</span>
+        </div>
+
+        <div>
+          <strong>02</strong>
+          <span>VIDEOJUEGO</span>
+        </div>
+
+        <div>
+          <strong>p5.js</strong>
+          <span>TECNOLOGÍA</span>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- PRESENTACION DEL PROYECTO -->
+    <section id="proyecto" class="section container">
+
+      <div class="section-heading">
+        <p class="eyebrow">EL UNIVERSO DEL PROYECTO</p>
+        <h2>¿DE QUÉ SE TRATA?</h2>
+      </div>
+
+      <div class="row">
+
+        <div class="col-12 col-7-md">
+          <article class="panel">
+            <span class="tag">INTRODUCCIÓN</span>
+
+            <h3>Una historia con espíritu arcade</h3>
+
+            <p>
+              Este proyecto toma como punto de partida el universo de Donkey Kong
+              para desarrollar dos propuestas interactivas: una aventura gráfica,
+              donde el recorrido se construye a través de escenas y decisiones,
+              y un videojuego con desafíos que ponen a prueba los reflejos del jugador.
+            </p>
+
+            <p>
+              La propuesta combina personajes, escenarios y elementos reconocibles
+              del mundo selvático con una producción propia realizada para la
+              comisión.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-12 col-5-md">
+          <aside class="fact-panel">
+
+            <p class="eyebrow">FICHA DEL PROYECTO</p>
+
+            <ul class="fact-list">
+              <li>
+                <span>Temática</span>
+                <strong>Donkey Kong</strong>
+              </li>
+
+              <li>
+                <span>Formato</span>
+                <strong>Experiencias interactivas</strong>
+              </li>
+
+              <li>
+                <span>Herramienta</span>
+                <strong>p5.js</strong>
+              </li>
+
+              <li>
+                <span>Publicación</span>
+                <strong>GitHub Pages</strong>
+              </li>
+            </ul>
+
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- AVENTURA GRAFICA -->
+    <section id="aventura" class="section section-dark">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">EXPERIENCIA 01</p>
+
+          <h2>AVENTURA GRÁFICA</h2>
+
+          <p class="section-intro">
+            Una historia interactiva sobre la convivencia de Donkey Kong, JumpMan y Pauline.
+            A partir de un conflicto, vas a decidir cómo reacciona Kong y qué camino
+            toma la historia, con diferentes situaciones y desenlaces.
+          </p>
+        </div>
+
+        <div class="experience-card">
+
+          <div class="experience-info">
+
+            <span class="tag tag-yellow">HISTORIA INTERACTIVA</span>
+
+            <h3>Elegí cómo continúa la historia</h3>
+
+            <p>
+              La historia plantea distintas decisiones: ignorar el problema, enojarse o
+              intentar solucionarlo. Más adelante, las elecciones de Donkey Kong
+              también pueden cambiar el destino de sus amigos y el final.
+            </p>
+
+            <a class="button primary big-button" href="aventura/index.html" target="_blank" rel="noopener">
+              ABRIR AVENTURA ↗
+            </a>
+
+          </div>
+
+          <div class="experience-screen">
+            <iframe src="aventura/index.html" title="Aventura gráfica de Donkey Kong" width="800" height="450"
+              loading="eager">
+            </iframe>
+          </div>
+
+        </div>
+
+        <p class="small-note">
+          Si el juego no aparece en el recuadro, usá el botón para abrirlo en una pestaña nueva.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- VIDEOJUEGO -->
+    <section id="videojuego" class="section container">
+
+      <div class="section-heading">
+        <p class="eyebrow">EXPERIENCIA 02</p>
+
+        <h2>EL VIDEOJUEGO</h2>
+
+        <p class="section-intro">
+          Una propuesta arcade en la selva: esquivá obstáculos, saltá y reuní
+          bananas, azúcar, leche, harina y huevos para completar el desafío.
+        </p>
+      </div>
+
+      <div class="experience-card reverse-card">
+
+        <div class="experience-screen">
+          <iframe src="juego/index.html" title="Videojuego de Donkey Kong" width="800" height="450" loading="eager">
+          </iframe>
+        </div>
+
+        <div class="experience-info">
+
+          <span class="tag">DESAFÍO ARCADE</span>
+
+          <h3>¡A jugar!</h3>
+
+          <p>
+            Controlá al personaje, esquivá los obstáculos y reuní los ingredientes
+            necesarios para preparar la receta. Tenés tres vidas para alcanzar
+            los objetivos de bananas, azúcar, leche, harina y huevos.
+          </p>
+
+          <p class="controls">
+            <strong>Controles:</strong> barra espaciadora para saltar.
+          </p>
+
+          <a class="button primary big-button" href="juego/index.html" target="_blank" rel="noopener">
+            ABRIR VIDEOJUEGO ↗
+          </a>
+
+        </div>
+
+      </div>
+
+      <p class="small-note">
+        Si el juego no aparece en el recuadro, usá el botón para abrirlo en una pestaña nueva.
+      </p>
+
+    </section>
+
+
+    <!-- PROCESO DE PRODUCCION -->
+    <section id="produccion" class="section section-brown">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">DE LA IDEA AL JUEGO</p>
+          <h2>PROCESO DE PRODUCCIÓN</h2>
+        </div>
+
+        <div class="row production-grid">
+
+          <div class="col-12 col-4-md">
+            <article class="step-card">
+              <span class="step-number">01</span>
+
+              <h3>Idea y concepto</h3>
+
+              <p>
+                El juego de Donkey Kong, que consiste en reunir los ingredientes necesarios para preparar una torta de
+                banana, surge de una de las tres historias que desarrollamos en la Aventura Gráfica, donde Donkey Kong
+                busca reconciliarse con Jumpman. El juego presenta un formato runner de desplazamiento lateral, en el
+                que el jugador debe recolectar los ingredientes necesarios para preparar la torta mientras esquiva
+                barriles que obstaculizan su avance.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-4-md">
+            <article class="step-card">
+              <span class="step-number">02</span>
+
+              <h3>Diseño y desarrollo</h3>
+
+              <p>
+                El diseño del juego está basado en la historia original de Donkey Kong y en la propuesta de Aventura
+                Gráfica desarrollada por el equipo. Se optó por un escenario selvático que
+                representa el entorno característico del personaje. Además, se incorporaron elementos icónicos como los
+                barriles y diversos ingredientes necesarios para la preparación de la torta de banana, entre ellos
+                bananas, huevos y harina.
+                Para el desarrollo utilizamos p5.js, con programación orientada a objetos, lo que nos permitió
+                separar y organizar mejor los distintos elementos del juego, como el personaje, los barriles y los
+                ingredientes que el jugador debe recolectar.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-4-md">
+            <article class="step-card">
+              <span class="step-number">03</span>
+
+              <h3>Pruebas y publicación</h3>
+
+              <p>
+                Revisión del funcionamiento, organización de los archivos y
+                preparación para publicar el proyecto en la web.
+              </p>
+            </article>
+          </div>
+
+        </div>
+
+        <p class="production-note">
+          Esta descripción es una presentación general del proceso. Se puede ampliar
+          con las tareas concretas que realizó el equipo durante la producción.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="section container">
+
+      <div class="section-heading">
+        <p class="eyebrow">QUIÉNES ESTÁN DETRÁS</p>
+        <h2>EL EQUIPO</h2>
+      </div>
+
+      <article class="panel team-panel">
+
+        <h3>Integrantes del proyecto</h3>
+
+        <p>
+          El proyecto fue realizado por Jorge Moyano y Felipe Ituarte.
+          Ambos participaron en la creación de las experiencias interactivas
+          desarrolladas para el trabajo final.
+        </p>
+
+        <p class="team-placeholder">
+          Jorge Moyano · Felipe Ituarte
+        </p>
+
+      </article>
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PAGINA -->
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <p class="footer-logo">
+        DONKEY KONG <span>PROJECT</span>
+      </p>
+
+      <p>Trabajo final · Programación · 2026</p>
+
+      <a href="#inicio">VOLVER ARRIBA ↑</a>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
